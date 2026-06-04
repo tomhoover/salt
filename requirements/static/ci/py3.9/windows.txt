@@ -38,7 +38,7 @@ cachetools==3.1.0
     # via google-auth
 cassandra-driver==3.23.0
     # via -r requirements/static/ci/common.in
-certifi==2022.12.7
+certifi==2024.7.4
     # via
     #   -r requirements/static/ci/common.in
     #   -r requirements/windows.txt
@@ -73,7 +73,7 @@ colorama==0.4.1
     # via pytest
 contextvars==2.4
     # via -r requirements/base.txt
-cryptography==3.4.7
+cryptography==46.0.7
     # via
     #   -r requirements/windows.txt
     #   etcd3-py
@@ -114,13 +114,13 @@ geomet==0.1.2
     # via cassandra-driver
 gitdb==4.0.7
     # via gitpython
-gitpython==3.1.30 ; python_version >= "3.7"
+gitpython==3.1.50 ; python_version >= "3.7"
     # via
     #   -r requirements/static/ci/common.in
     #   -r requirements/windows.txt
 google-auth==1.6.3
     # via kubernetes
-idna==2.8
+idna==3.15
     # via
     #   etcd3-py
     #   requests
@@ -146,7 +146,7 @@ jaraco.functools==2.0
     #   tempora
 jaraco.text==3.5.0
     # via jaraco.collections
-jinja2==3.1.2
+jinja2==3.1.6
     # via
     #   -r requirements/base.txt
     #   moto
@@ -164,7 +164,7 @@ kubernetes==3.0.0
     # via -r requirements/static/ci/common.in
 looseversion==1.0.2
     # via -r requirements/base.txt
-lxml==4.9.1
+lxml==6.1.0
     # via -r requirements/windows.txt
 mako==1.2.2
     # via
@@ -223,7 +223,7 @@ psutil==5.8.0
     #   pytest-system-statistics
 pyasn1-modules==0.2.4
     # via google-auth
-pyasn1==0.4.8
+pyasn1==0.6.3
     # via
     #   -r requirements/windows.txt
     #   pyasn1-modules
@@ -233,15 +233,15 @@ pycparser==2.21 ; python_version >= "3.9"
     #   -r requirements/static/ci/common.in
     #   -r requirements/windows.txt
     #   cffi
-pycryptodomex==3.10.1
+pycryptodomex==3.19.1
     # via -r requirements/crypto.txt
 pygit2==1.9.1 ; python_version >= "3.7"
     # via -r requirements/static/ci/windows.in
 pymssql==2.2.1
     # via -r requirements/windows.txt
-pymysql==1.0.2
+pymysql==1.1.1
     # via -r requirements/windows.txt
-pyopenssl==20.0.1
+pyopenssl==26.0.0
     # via
     #   -r requirements/windows.txt
     #   etcd3-py
@@ -427,7 +427,7 @@ yarl==1.7.2
     # via aiohttp
 zc.lockfile==2.0
     # via cherrypy
-zipp==3.5.0
+zipp==3.19.1
     # via importlib-metadata
 
 # The following packages are considered to be unsafe in a requirements file:

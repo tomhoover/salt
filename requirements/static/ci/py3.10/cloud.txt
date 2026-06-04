@@ -8,7 +8,7 @@ adal==1.2.7
     # via
     #   azure-datalake-store
     #   msrestazure
-aiohttp==3.8.1
+aiohttp==3.14.0
     # via etcd3-py
 aiosignal==1.2.0
     # via aiohttp
@@ -350,7 +350,7 @@ cachetools==4.2.2
     # via google-auth
 cassandra-driver==3.25.0
     # via -r requirements/static/ci/common.in
-certifi==2022.12.7
+certifi==2024.7.4
     # via
     #   -r requirements/static/ci/common.in
     #   kubernetes
@@ -385,7 +385,7 @@ contextvars==2.4
     # via -r requirements/base.txt
 croniter==1.0.15 ; sys_platform != "win32"
     # via -r requirements/static/ci/common.in
-cryptography==3.3.2
+cryptography==46.0.7
     # via
     #   adal
     #   azure-cosmosdb-table
@@ -430,11 +430,11 @@ geomet==0.2.1.post1
     # via cassandra-driver
 gitdb==4.0.7
     # via gitpython
-gitpython==3.1.30 ; python_version >= "3.7"
+gitpython==3.1.50 ; python_version >= "3.7"
     # via -r requirements/static/ci/common.in
 google-auth==2.1.0
     # via kubernetes
-idna==2.8
+idna==3.15
     # via
     #   etcd3-py
     #   requests
@@ -460,7 +460,7 @@ jaraco.functools==3.3.0
     #   tempora
 jaraco.text==3.5.1
     # via jaraco.collections
-jinja2==3.1.2
+jinja2==3.1.6
     # via
     #   -r requirements/base.txt
     #   junos-eznc
@@ -487,7 +487,7 @@ libnacl==1.8.0 ; sys_platform != "win32" and sys_platform != "darwin"
     # via -r requirements/static/ci/common.in
 looseversion==1.0.2
     # via -r requirements/base.txt
-lxml==4.9.1
+lxml==6.1.0
     # via
     #   junos-eznc
     #   ncclient
@@ -652,7 +652,7 @@ psutil==5.8.0
     #   pytest-system-statistics
 pyasn1-modules==0.2.8
     # via google-auth
-pyasn1==0.4.8
+pyasn1==0.6.3
     # via
     #   pyasn1-modules
     #   rsa
@@ -662,7 +662,7 @@ pycparser==2.21 ; python_version >= "3.9"
     #   -r requirements/static/ci/common.in
     #   -r requirements/static/pkg/linux.in
     #   cffi
-pycryptodomex==3.10.1
+pycryptodomex==3.19.1
     # via -r requirements/crypto.txt
 pyinotify==0.9.6 ; sys_platform != "win32" and sys_platform != "darwin" and platform_system != "openbsd"
     # via -r requirements/static/ci/common.in
@@ -670,7 +670,7 @@ pyjwt==2.4.0
     # via adal
 pynacl==1.4.0
     # via paramiko
-pyopenssl==20.0.1
+pyopenssl==26.0.0
     # via
     #   -r requirements/static/pkg/linux.in
     #   etcd3-py
@@ -762,7 +762,7 @@ requests-ntlm==1.1.0
     # via pywinrm
 requests-oauthlib==1.3.0
     # via msrest
-requests==2.25.1
+requests==2.33.0
     # via
     #   -r requirements/base.txt
     #   -r requirements/static/ci/common.in
@@ -854,7 +854,7 @@ typing-extensions==4.2.0
     # via
     #   pytest-shell-utilities
     #   pytest-system-statistics
-urllib3==1.26.6
+urllib3==2.7.0
     # via
     #   botocore
     #   kubernetes
@@ -887,7 +887,7 @@ yarl==1.7.2
     # via aiohttp
 zc.lockfile==2.0
     # via cherrypy
-zipp==3.6.0
+zipp==3.19.1
     # via importlib-metadata
 
 # The following packages are considered to be unsafe in a requirements file:

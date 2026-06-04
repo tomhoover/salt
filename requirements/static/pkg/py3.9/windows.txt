@@ -4,7 +4,7 @@
 #
 #    pip-compile --output-file=requirements/static/pkg/py3.9/windows.txt requirements/static/pkg/windows.in requirements/windows.txt
 #
-certifi==2022.12.7
+certifi==2024.7.4
     # via
     #   -r requirements/windows.txt
     #   requests
@@ -23,7 +23,7 @@ clr-loader==0.2.4
     # via pythonnet
 contextvars==2.4
     # via -r requirements/base.txt
-cryptography==3.4.7
+cryptography==46.0.7
     # via
     #   -r requirements/windows.txt
     #   pyopenssl
@@ -31,9 +31,9 @@ distro==1.5.0
     # via -r requirements/base.txt
 gitdb==4.0.7
     # via gitpython
-gitpython==3.1.30 ; python_version >= "3.7"
+gitpython==3.1.50 ; python_version >= "3.7"
     # via -r requirements/windows.txt
-idna==2.8
+idna==3.15
     # via requests
 immutables==0.15
     # via contextvars
@@ -52,13 +52,13 @@ jaraco.functools==2.0
     #   tempora
 jaraco.text==3.5.0
     # via jaraco.collections
-jinja2==3.1.2
+jinja2==3.1.6
     # via -r requirements/base.txt
 jmespath==1.0.1
     # via -r requirements/base.txt
 looseversion==1.0.2
     # via -r requirements/base.txt
-lxml==4.9.1
+lxml==6.1.0
     # via -r requirements/windows.txt
 mako==1.2.2
     # via -r requirements/windows.txt
@@ -81,19 +81,19 @@ portend==2.6
     # via cherrypy
 psutil==5.8.0
     # via -r requirements/base.txt
-pyasn1==0.4.8
+pyasn1==0.6.3
     # via -r requirements/windows.txt
 pycparser==2.21
     # via
     #   -r requirements/windows.txt
     #   cffi
-pycryptodomex==3.10.1
+pycryptodomex==3.19.1
     # via -r requirements/crypto.txt
 pymssql==2.2.1
     # via -r requirements/windows.txt
-pymysql==1.0.2
+pymysql==1.1.1
     # via -r requirements/windows.txt
-pyopenssl==20.0.1
+pyopenssl==26.0.0
     # via -r requirements/windows.txt
 python-dateutil==2.8.1
     # via -r requirements/windows.txt
@@ -139,7 +139,7 @@ wmi==1.5.1
     # via -r requirements/windows.txt
 zc.lockfile==2.0
     # via cherrypy
-zipp==3.5.0
+zipp==3.19.1
     # via importlib-metadata
 
 # The following packages are considered to be unsafe in a requirements file:
