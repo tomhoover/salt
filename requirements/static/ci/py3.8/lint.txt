@@ -8,7 +8,7 @@ adal==1.2.7
     # via
     #   azure-datalake-store
     #   msrestazure
-aiohttp==3.8.1
+aiohttp==3.14.0
     # via etcd3-py
 aiosignal==1.2.0
     # via aiohttp
@@ -355,7 +355,7 @@ cachetools==4.2.2
     #   python-telegram-bot
 cassandra-driver==3.25.0
     # via -r requirements/static/ci/common.in
-certifi==2022.12.7
+certifi==2024.7.4
     # via
     #   -r requirements/static/ci/common.in
     #   kubernetes
@@ -397,7 +397,7 @@ contextvars==2.4
     # via -r requirements/base.txt
 croniter==1.0.15 ; sys_platform != "win32"
     # via -r requirements/static/ci/common.in
-cryptography==3.4.7
+cryptography==46.0.7
     # via
     #   adal
     #   ansible-core
@@ -438,13 +438,13 @@ geomet==0.2.1.post1
     # via cassandra-driver
 gitdb==4.0.7
     # via gitpython
-gitpython==3.1.30 ; python_version >= "3.7"
+gitpython==3.1.50 ; python_version >= "3.7"
     # via -r requirements/static/ci/common.in
 google-auth==2.0.1
     # via kubernetes
 hglib==2.6.1
     # via -r requirements/static/ci/linux.in
-idna==3.2
+idna==3.15
     # via
     #   etcd3-py
     #   requests
@@ -470,7 +470,7 @@ jaraco.functools==3.3.0
     #   tempora
 jaraco.text==3.5.1
     # via jaraco.collections
-jinja2==3.1.2
+jinja2==3.1.6
     # via
     #   -r requirements/base.txt
     #   ansible-core
@@ -505,7 +505,7 @@ loguru==0.6.0
     # via ciscoconfparse
 looseversion==1.0.2
     # via -r requirements/base.txt
-lxml==4.9.1
+lxml==6.1.0
     # via
     #   junos-eznc
     #   napalm
@@ -678,7 +678,7 @@ psutil==5.8.0
     # via -r requirements/base.txt
 pyasn1-modules==0.2.8
     # via google-auth
-pyasn1==0.4.8
+pyasn1==0.6.3
     # via
     #   pyasn1-modules
     #   rsa
@@ -686,7 +686,7 @@ pycodestyle==2.5.0
     # via saltpylint
 pycparser==2.20
     # via cffi
-pycryptodomex==3.10.1
+pycryptodomex==3.19.1
     # via -r requirements/crypto.txt
 pyeapi==0.8.4
     # via napalm
@@ -704,11 +704,11 @@ pylint==2.4.4
     # via
     #   -r requirements/static/ci/lint.in
     #   saltpylint
-pymysql==1.0.2 ; python_version > "3.5"
+pymysql==1.1.1 ; python_version > "3.5"
     # via -r requirements/static/ci/linux.in
 pynacl==1.4.0
     # via paramiko
-pyopenssl==20.0.1
+pyopenssl==26.0.0
     # via
     #   -r requirements/static/pkg/linux.in
     #   etcd3-py
@@ -768,7 +768,7 @@ redis==3.5.3
     # via redis-py-cluster
 requests-oauthlib==1.3.0
     # via msrest
-requests==2.26.0
+requests==2.33.0
     # via
     #   -r requirements/base.txt
     #   -r requirements/static/ci/common.in
@@ -876,7 +876,7 @@ twilio==7.9.2
     # via -r requirements/static/ci/linux.in
 tzlocal==3.0
     # via apscheduler
-urllib3==1.26.6
+urllib3==2.7.0
     # via
     #   botocore
     #   kubernetes
@@ -907,7 +907,7 @@ yarl==1.7.2
     # via aiohttp
 zc.lockfile==2.0
     # via cherrypy
-zipp==3.5.0
+zipp==3.19.1
     # via importlib-metadata
 
 # The following packages are considered to be unsafe in a requirements file:

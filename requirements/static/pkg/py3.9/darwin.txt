@@ -6,7 +6,7 @@
 #
 apache-libcloud==2.5.0
     # via -r requirements/darwin.txt
-certifi==2022.12.7
+certifi==2024.7.4
     # via requests
 cffi==1.14.6
     # via cryptography
@@ -18,7 +18,7 @@ cherrypy==18.6.1
     # via -r requirements/darwin.txt
 contextvars==2.4
     # via -r requirements/base.txt
-cryptography==3.3.2
+cryptography==46.0.7
     # via
     #   -r requirements/darwin.txt
     #   pyopenssl
@@ -26,9 +26,9 @@ distro==1.5.0
     # via -r requirements/base.txt
 gitdb==4.0.5
     # via gitpython
-gitpython==3.1.30 ; python_version >= "3.7"
+gitpython==3.1.50 ; python_version >= "3.7"
     # via -r requirements/darwin.txt
-idna==2.8
+idna==3.15
     # via
     #   -r requirements/darwin.txt
     #   requests
@@ -47,7 +47,7 @@ jaraco.functools==2.0
     #   tempora
 jaraco.text==3.5.1
     # via jaraco.collections
-jinja2==3.1.2
+jinja2==3.1.6
     # via -r requirements/base.txt
 jmespath==1.0.1
     # via -r requirements/base.txt
@@ -76,15 +76,15 @@ portend==2.6
     # via cherrypy
 psutil==5.8.0
     # via -r requirements/base.txt
-pyasn1==0.4.8
+pyasn1==0.6.3
     # via -r requirements/darwin.txt
 pycparser==2.21
     # via
     #   -r requirements/darwin.txt
     #   cffi
-pycryptodomex==3.9.8
+pycryptodomex==3.19.1
     # via -r requirements/crypto.txt
-pyopenssl==19.0.0
+pyopenssl==26.0.0
     # via -r requirements/darwin.txt
 python-dateutil==2.8.0
     # via -r requirements/darwin.txt
@@ -121,7 +121,7 @@ vultr==1.0.1
     # via -r requirements/darwin.txt
 zc.lockfile==2.0
     # via cherrypy
-zipp==3.5.0
+zipp==3.19.1
     # via importlib-metadata
 
 # The following packages are considered to be unsafe in a requirements file:

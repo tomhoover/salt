@@ -8,7 +8,7 @@ alabaster==0.7.12
     # via sphinx
 babel==2.9.1
     # via sphinx
-certifi==2022.12.7
+certifi==2024.7.4
     # via
     #   -c requirements/static/ci/py3.8/linux.txt
     #   requests
@@ -34,7 +34,7 @@ distro==1.5.0
     #   -r requirements/base.txt
 docutils==0.16
     # via sphinx
-idna==2.8
+idna==3.15
     # via
     #   -c requirements/static/ci/py3.8/linux.txt
     #   requests
@@ -62,7 +62,7 @@ jaraco.text==3.5.1
     # via
     #   -c requirements/static/ci/py3.8/linux.txt
     #   jaraco.collections
-jinja2==3.1.2
+jinja2==3.1.6
     # via
     #   -c requirements/static/ci/py3.8/linux.txt
     #   -r requirements/base.txt
@@ -117,7 +117,7 @@ psutil==5.8.0
     # via
     #   -c requirements/static/ci/py3.8/linux.txt
     #   -r requirements/base.txt
-pycryptodomex==3.9.8
+pycryptodomex==3.19.1
     # via
     #   -c requirements/static/ci/py3.8/linux.txt
     #   -r requirements/crypto.txt
@@ -139,7 +139,7 @@ pyzmq==23.2.0
     # via
     #   -c requirements/static/ci/py3.8/linux.txt
     #   -r requirements/zeromq.txt
-requests==2.25.1
+requests==2.33.0
     # via
     #   -c requirements/static/ci/py3.8/linux.txt
     #   -r requirements/base.txt
@@ -183,7 +183,7 @@ typing-extensions==4.2.0
     #   myst-docutils
 uc-micro-py==1.0.1
     # via linkify-it-py
-urllib3==1.26.6
+urllib3==2.7.0
     # via
     #   -c requirements/static/ci/py3.8/linux.txt
     #   requests
