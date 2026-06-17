@@ -39,7 +39,7 @@ exceptiongroup==1.1.0
     # via pytest
 filelock==3.9.0
     # via virtualenv
-idna==3.4
+idna==3.15
     # via requests
 immutables==0.19
     # via contextvars
@@ -155,7 +155,7 @@ typing-extensions==4.4.0
     #   pydantic
     #   pytest-shell-utilities
     #   pytest-system-statistics
-urllib3==1.26.14
+urllib3==2.7.0
     # via requests
 virtualenv==20.18.0
     # via pytest-salt-factories

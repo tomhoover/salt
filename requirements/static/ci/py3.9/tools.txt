@@ -20,7 +20,7 @@ charset-normalizer==3.0.1
     # via requests
 commonmark==0.9.1
     # via rich
-idna==3.4
+idna==3.15
     # via requests
 jinja2==3.1.2
     # via -r requirements/static/ci/tools.in
