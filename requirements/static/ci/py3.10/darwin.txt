@@ -8,7 +8,7 @@ adal==1.2.5
     # via
     #   azure-datalake-store
     #   msrestazure
-aiohttp==3.8.1
+aiohttp==3.14.1
     # via etcd3-py
 aiosignal==1.2.0
     # via aiohttp
@@ -668,7 +668,7 @@ pycryptodomex==3.9.8
     # via -r requirements/crypto.txt
 pygit2==1.9.1 ; python_version >= "3.7"
     # via -r requirements/static/ci/darwin.in
-pyjwt==2.4.0
+pyjwt==2.13.0
     # via adal
 pynacl==1.3.0
     # via paramiko
